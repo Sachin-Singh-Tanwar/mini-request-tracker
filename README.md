@@ -1,28 +1,28 @@
 # Mini Request Tracker
 
-A small full-stack demo web app for tracking client requests/bookings. Built with Flask + SQLite, with CRUD operations, status updates, search/filter, and a clean dashboard UI.
+A small full-stack Flask + SQLite web app for managing client/project requests. It includes CRUD, workflow status transitions, activity log, notes, search/filter, dashboard stats, and CSV export.
 
 ![Mini Request Tracker](screenshots/dashboard.png)
 
-## What it demonstrates
-- Full-stack web app basics (Flask routes + SQLite persistence)
-- CRUD: create, list, update status, delete requests
-- Search/filter and simple dashboard stats
-- Local run with minimal dependencies
+## Features
+- **CRUD:** create, view, update, delete requests
+- **Workflow statuses:** New → In Review → In Progress → Done / Closed
+- **Activity log:** status changes and note additions are recorded
+- **Notes/comments:** add internal notes per request
+- **Search & filter:** by text and status
+- **CSV export:** export filtered or all requests
+- **Local persistence:** SQLite auto-created at `instance/app.db`
 
 ## Local run
 ```bash
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-# source .venv/bin/activate
-
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 python app.py
 ```
 Open `http://127.0.0.1:5001`.
 
 ## Notes
-- SQLite database is auto-created locally (`instance/app.db`).
-- Demo/portfolio project only; no real client data.
+- Demo/portfolio project; no real client data.
+- Keyless and local; no external services required.
